@@ -31,7 +31,7 @@ Acting as a **Technology Governance / PMO Risk Analyst**, I:
 | Artefact | Contents |
 |---|---|
 | **Risk Register** | 9 risks with cause, event, impact, inherent and residual scores, treatment and escalation |
-| **Issue Log** | 7 live issues with owner, priority and action |
+| **Issue Log** | 7 issues (5 open, 2 closed) with owner, priority and action |
 | **Controls Library** | 12 preventive and detective controls with evidence and effectiveness rating |
 | **Action Tracker** | 10 mitigation actions with owner, priority and status |
 | **Change & Escalation Log** | 3 change requests, including an AED 85,000 budget request |
