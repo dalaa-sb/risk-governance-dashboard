@@ -4,6 +4,8 @@
 
 Portfolio case study · Power BI · Excel · Technology Risk / GRC
 
+> **Simulated case study.** The organisation, people and figures are fictional. It does not represent employment experience.
+
 > **Key insight:** Controls cut exposure on 5 of 9 risks, but the 4 risks still at critical (16/25) are exactly where mitigation is not yet implemented or depends on the vendor. The recommendation is a **conditional go-live**, not a green light.
 
 ![Executive risk dashboard](assets/executive-dashboard.png)
@@ -31,7 +33,7 @@ Acting as a **Technology Governance / PMO Risk Analyst**, I:
 | Artefact | Contents |
 |---|---|
 | **Risk Register** | 9 risks with cause, event, impact, inherent and residual scores, treatment and escalation |
-| **Issue Log** | 7 live issues with owner, priority and action |
+| **Issue Log** | 7 issues (5 open, 2 closed) with owner, priority and action |
 | **Controls Library** | 12 preventive and detective controls with evidence and effectiveness rating |
 | **Action Tracker** | 10 mitigation actions with owner, priority and status |
 | **Change & Escalation Log** | 3 change requests, including an AED 85,000 budget request |
@@ -74,8 +76,10 @@ Risk Assessment · Risk Registers · Controls & Assurance · Issue Management ·
 | `Technology_Project_Governance_Risk_Dashboard.pbix` | Power BI report |
 | `Technology_Project_Governance_Risk_Dashboard.pdf` | Static export of the dashboard |
 | `Governance_Risk_Data.xlsx` | Risk register, issues, controls, actions, changes and KPIs |
-| `reports/Management_Risk_Report.pdf` | One-page executive report |
+| `reports/Management_Risk_Report.pdf` | One-page management report |
 
-## Note
+Open the `.pbix` in Power BI Desktop (free, Windows), or view the PDF export.
 
-This is a simulated case study built for portfolio practice. The organisation, people and figures are fictional, and it does not represent employment experience.
+## License
+
+MIT. See [LICENSE](LICENSE).
